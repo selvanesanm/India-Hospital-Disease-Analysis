@@ -1,2 +1,4 @@
-# India-Hospital-Disease-Analysis
-Developed an interactive Power BI dashboard to analyze hospital disease trends, patient statistics, treatment outcomes, recovery rates, and mortality across India. Used data cleaning, data visualization, and DAX measures to generate meaningful healthcare insights and support data-driven decision-making.
+• Developed an interactive Power BI dashboard to visualize disease trends and analyze healthcare data.
+• Cleaned, transformed, and organized disease-related data and built a data model by establishing relationships
+between multiple tables.
+• Created interactive reports using charts, cards, maps, slicers, DAX measures, and calculated columns.
